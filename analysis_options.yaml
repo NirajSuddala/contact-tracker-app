@@ -1,1 +1,18 @@
 include: package:flutter_lints/flutter.yaml
+
+analyzer:
+
+  errors:
+    missing_return: error
+
+linter:
+  rules:
+    avoid_print: true
+    always_declare_return_types: true
+    always_specify_types: true
+    avoid_empty_else: true
+    avoid_init_to_null: true
+    avoid_null_checks_in_equality_operators: true
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    use_key_in_widget_constructors: true

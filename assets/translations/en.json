@@ -1,0 +1,14 @@
+
+{
+  "contacts": {
+    "title": "Contacts",
+    "add": "Add Contact",
+    "empty": "No contacts found. Add some!",
+    "add_title": "New Contact",
+    "name": "Name",
+    "phone": "Phone",
+    "save": "Save",
+    "name_required": "Please enter a name",
+    "phone_required": "Please enter a phone number"
+  }
+}
